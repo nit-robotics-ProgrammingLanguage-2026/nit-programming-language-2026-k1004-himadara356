@@ -14,7 +14,7 @@ int main(void)
     {
         for (btwo = 0; btwo < 3; btwo++)
             // btwo<3まで入ってきた順に改行していきbtwoが終わったらまた上に戻り、aoneが3になるまでこの動きを続ける
-        {　　
+        {
             printf("%d", *(printa + btwo * 3 + aone));
             if (btwo < 2) printf(" ");
         }
