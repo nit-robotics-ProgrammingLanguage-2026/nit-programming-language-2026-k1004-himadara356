@@ -2,19 +2,19 @@
 
 int main(void)
 {
-    int x[3][3];
-    int *p = &x[0][0];
-    int a, b;
-    for (a = 0; a < 9; a++)
+    int box[3][3];
+    int *printa = &box[0][0];
+    int aone, btwo;
+    for (aone = 0; aone < 9; aone++)
     {
-        scanf("%d", p + a);
+        scanf("%d", printa + aone);
     }
-    for (a = 0; a < 3; a++)
+    for (aone = 0; aone < 3; aone++)
     {
-        for (b = 0; b < 3; b++)
+        for (btwo = 0; btwo < 3; btwo++)
         {
-            printf("%d", *(p + b * 3 + a));
-            if (b < 2) printf(" ");
+            printf("%d", *(printa + btwo * 3 + aone));
+            if (btwo < 2) printf(" ");
         }
         printf("\n");
     }
